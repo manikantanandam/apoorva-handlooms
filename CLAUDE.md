@@ -19,4 +19,4 @@ Planning workspace for launching "Apoorva Handlooms", a medium-size handloom sho
 - `scripts/build_site.py` copies `site_src/` plus the above into `site/` and writes `manifest.json`; `site_src/app.js` builds a tab per manifest entry (Chart.js, PapaParse, marked from cdnjs, no bundler).
 - Dashboard logic expects `tasks.csv` columns `status` (`done` marks completion) and `budget.csv` columns `category`, `planned`, `actual`.
 - Decisions are logged as numbered files in `docs/decisions/`.
-- Repo is private; Pages on private repos needs a paid GitHub plan.
+- Repo is public (Pages on private repos needs a paid GitHub plan), so keep sensitive numbers out of it.
