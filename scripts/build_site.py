@@ -20,7 +20,7 @@ def build() -> None:
     for p in sorted((ROOT / "data").glob("*.csv")):
         shutil.copy(p, SITE / "data" / p.name)
         manifest["csv"].append(p.name)
-    for folder in ("research", "plan", "knowledge"):
+    for folder in ("research", "plan", "knowledge", "knowledge-te"):
         (SITE / folder).mkdir()
         for p in sorted((ROOT / folder).glob("*.md")):
             shutil.copy(p, SITE / folder / p.name)

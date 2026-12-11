@@ -86,6 +86,7 @@ function show(id) {
     { name: "Plan", items: docsIn("plan") },
     { name: "Research", items: docsIn("research") },
     { name: "Knowledge", items: docsIn("knowledge") },
+    { name: "తెలుగు", items: docsIn("knowledge-te") },
   ].filter((g) => g.items.length);
   $("#tabs").innerHTML = groups.map((g) => `<button data-group="${g.name}">${esc(g.name)}</button>`).join("");
   $("#tabs").onclick = (e) => {
