@@ -17,4 +17,4 @@ No authoritative breakdown for Mangalagiri was found. Collect your own numbers f
 - Mangalagiri cotton dress material sets sell around Rs 675 online (unstitched, one marketplace).
 
 ## Your price sheet (fill from quotes)
-For each product: wholesale quote, your landed cost (transport, packing), target markup, shelf price, discount room. Keep competitor prices from `data/competitors.csv` beside it.
+For each product: wholesale quote, your landed cost (transport, packing), target markup, shelf price, discount room. Keep competitor prices from `data/competitors.csv` beside it. The working sheet is `data/pricing.csv`; the method, break-even and discount policy are in `plan/pricing-and-profit.md`.

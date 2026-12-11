@@ -1,8 +1,8 @@
-category,item,planned,actual,notes
-Inventory,Opening stock,700000,0,40% of 17.5L base; assumption
-Premises,Deposit and advance rent,150000,0,Assumption; verify local rent
-Premises,Interiors and fixtures,300000,0,Assumption
-Legal,Registrations and licences,30000,0,Assumption; confirm with CA
-Marketing,Launch and branding,100000,0,Assumption
-Operations,Billing system and staff (3 months),220000,0,Assumption
-Reserve,Working capital buffer,250000,0,Keep 15%+ unspent
+category,item,kind,planned,actual,notes
+Inventory,Opening stock,stock,700000,0,40% of 17.5L base; buy about 60% at launch and the rest after 4-6 weeks
+Premises,Deposit and advance rent,deposit,150000,0,Assumption; mostly refundable; verify local rent
+Premises,Interiors and fixtures,setup,275000,0,Assumption; trimmed from 3.0L to keep the reserve at 15%
+Legal,Registrations and licences,setup,30000,0,Assumption; confirm with CA (trademark about 13.5k)
+Marketing,Launch and branding,setup,100000,0,Split in marketing_calendar.csv
+Operations,Billing system and staff (3 months),running,220000,0,Assumption
+Reserve,Working capital buffer,reserve,275000,0,Keep 15%+ unspent; covers rent and bills until break-even

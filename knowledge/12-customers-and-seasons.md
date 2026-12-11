@@ -9,7 +9,7 @@ Evidence is thin and mostly from retailers' marketing. Use as hypotheses and tes
 - **Not found:** Sankranti and Ugadi sales data, monthly sell-through, and wholesale volumes.
 
 ## Track from day one
-Record sales by month and category in a new CSV so the product mix and buying calendar come from your data, not guesses.
+Record sales by month and category in `data/sales_log.csv` so the product mix and buying calendar come from your data, not guesses. The Profit dashboard plots it against break-even. Festival dates and campaigns are in `data/marketing_calendar.csv`.
 
 ## Talking to buyers (practise)
 - Why this saree is handloom, in one sentence

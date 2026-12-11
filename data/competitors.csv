@@ -1,1 +1,9 @@
-name,location,type,price_range,notes
+name,type,location,distance_km,size_sqft,staff,categories,cotton_saree_low,cotton_saree_high,silk_saree_low,silk_saree_high,discounts,online,strengths,weaknesses,visited,status
+Society showroom (Apex Society or a member society),Society outlet,Mangalagiri,,,,,,,,,,,,,,to visit
+Main-road saree shop A,Private retailer,Mangalagiri main road,,,,,,,,,,,,,,to visit
+Main-road saree shop B,Private retailer,Mangalagiri main road,,,,,,,,,,,,,,to visit
+Main-road saree shop C,Private retailer,Mangalagiri main road,,,,,,,,,,,,,,to visit
+APCO showroom (nearest; locate),State cooperative,Vijayawada or Guntur,,,,,,,,,,,,,,to visit
+Large multi-brand saree store,Chain,Vijayawada,,,,,,,,,,,,,,to visit
+Large multi-brand saree store,Chain,Guntur,,,,,,,,,,,,,,to visit
+Online marketplace sellers of Mangalagiri cotton,Online,India-wide,,,,,,,,,,,,,,to check
