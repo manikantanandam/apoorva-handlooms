@@ -1,8 +1,8 @@
 category,item,planned,actual,notes
-Inventory,Opening stock,0,0,TBD after research
-Premises,Deposit and advance rent,0,0,TBD
-Premises,Interiors and fixtures,0,0,TBD
-Legal,Registrations and licences,0,0,TBD
-Marketing,Launch and branding,0,0,TBD
-Operations,Billing system and staff (3 months),0,0,TBD
-Reserve,Working capital buffer,0,0,TBD
+Inventory,Opening stock,700000,0,40% of 17.5L base; assumption
+Premises,Deposit and advance rent,150000,0,Assumption; verify local rent
+Premises,Interiors and fixtures,300000,0,Assumption
+Legal,Registrations and licences,30000,0,Assumption; confirm with CA
+Marketing,Launch and branding,100000,0,Assumption
+Operations,Billing system and staff (3 months),220000,0,Assumption
+Reserve,Working capital buffer,250000,0,Keep 15%+ unspent
