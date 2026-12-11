@@ -19,3 +19,9 @@
 ## స్థలంలో నిర్ధారించుకోవాల్సినవి
 - మీరు సందర్శించే సొసైటీలు ఏ రకాల మగ్గాలు వాడుతున్నాయి, ఏ ఉత్పత్తులకు
 - ప్రతి మగ్గంలో షటిల్ త్రో రకమా, ఫ్లై రకమా
+
+## చిత్రాలు
+
+![Woman weaving on a loom in Dharmavaram](https://commons.wikimedia.org/wiki/Special:FilePath/%E0%B0%AE%E0%B0%97%E0%B1%8D%E0%B0%97%E0%B0%82_%E0%B0%A8%E0%B1%87%E0%B0%B8%E0%B1%8D%E0%B0%A4%E0%B1%81%E0%B0%A8%E0%B1%8D%E0%B0%A8_%E0%B0%AE%E0%B0%B9%E0%B0%BF%E0%B0%B3._IMG_20200126_145718-01.jpg?width=700)
+*ధర్మవరంలో మగ్గంపై నేస్తున్న మహిళ, ఆంధ్రప్రదేశ్ (2020). ఫోటో: Ch Maheswara Raju. లైసెన్స్: CC BY-SA 4.0. [మూలం](https://commons.wikimedia.org/wiki/File:%E0%B0%AE%E0%B0%97%E0%B1%8D%E0%B0%97%E0%B0%82_%E0%B0%A8%E0%B1%87%E0%B0%B8%E0%B1%8D%E0%B0%A4%E0%B1%81%E0%B0%A8%E0%B1%8D%E0%B0%A8_%E0%B0%AE%E0%B0%B9%E0%B0%BF%E0%B0%B3._IMG_20200126_145718-01.jpg)*
+
