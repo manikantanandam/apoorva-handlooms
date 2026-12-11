@@ -1,7 +1,7 @@
 # Gaps still to learn
 
 - Real yarn counts, dye types and wages from Mangalagiri societies (topics 07, 09 and 10 list questions)
-- Quality checks before buying: shrinkage, count verification, defect grading
+- Quality checks before buying: now drafted in topic 13 and `plan/quality-standards.md`; still need count verification and local defect names
 - Frame loom construction and which products use it
 - Current wholesale prices and margins (no source found)
 - Sankranti, Ugadi and summer cotton demand data

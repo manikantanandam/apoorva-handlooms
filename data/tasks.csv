@@ -1,39 +1,51 @@
-id,task,phase,due,status
-1,Decide budget range and funding source,Research,2026-12-20,todo
-2,Survey Mangalagiri handloom market and weavers,Research,2026-12-24,in progress
-3,Visit 3-5 competing shops (Mangalagiri/Guntur/Vijayawada),Research,2026-12-27,todo
-4,Shortlist product mix (cotton sarees / dress material / men's wear / home linen),Research,2026-12-31,todo
-5,Identify suppliers: weaver societies and APCO,Research,2027-01-03,todo
-6,Draft business plan and 12-month cash flow,Plan,2027-01-10,todo
-7,Finalize shop location and lease terms,Plan,2027-01-14,todo
-8,Brand name and logo (Apoorva Handlooms),Plan,2027-01-14,todo
-9,Register: Udyam / GST / Shop and Establishment,Execute,2027-01-24,todo
-10,Interiors and fixtures,Execute,2027-02-07,todo
-11,Buy opening inventory,Execute,2027-02-14,todo
-12,Billing/POS setup and staff hiring,Execute,2027-02-14,todo
-13,Social media and WhatsApp catalog,Execute,2027-02-21,todo
-14,Soft launch,Launch,2027-02-24,todo
-15,Grand launch,Launch,2027-03-01,todo
-16,Visit Handlooms and Textiles Director's office for society list,Research,2026-12-16,todo
-17,Visit Mangalagiri Apex Society and 2 weaver societies with question sheet,Research,2026-12-19,todo
-18,Visit 3 more societies and log answers in weaver_interviews.csv,Research,2026-12-24,todo
-19,Collect quotes for 8 products from 5+ societies (quotes.csv),Research,2026-12-31,todo
-20,Handloom vs powerloom side-by-side practice and own photos,Research,2026-12-26,todo
-21,Visit a dyer and run bleed and rub tests on 5 sarees,Research,2027-01-02,todo
-22,Walk main road: shop rents and 5 competitor visits (competitors.csv),Research,2026-12-27,todo
-23,Meet a CA: business structure and GST decision,Plan,2027-01-05,todo
-24,Check AP Shop and Establishment fee and trade licence process,Plan,2027-01-08,todo
-25,Search trademark database for Apoorva Handlooms,Plan,2027-01-08,todo
-26,Handle Uppada/Dharmavaram/Venkatagiri samples at APCO or showroom,Research,2027-01-10,todo
-27,Finish price build-up for 20 products,Plan,2027-01-12,todo
-28,Register Udyam and open current account,Execute,2027-01-17,todo
-29,"File trademark (classes 24, 25, 35)",Execute,2027-01-20,todo
-30,Sign shop lease and get landlord NOC,Execute,2027-01-24,todo
-31,Apply Shop and Establishment and trade licence,Execute,2027-01-31,todo
-32,Check Handloom Mark requirements with Textiles Committee,Plan,2027-01-31,todo
-33,Choose billing software and UPI/card setup,Execute,2027-02-07,todo
-34,Place first stock order (about 60% of plan),Execute,2027-02-10,todo
-35,Hire and train staff on care and authenticity talk,Execute,2027-02-17,todo
-36,Shop insurance and stock labelling,Execute,2027-02-20,todo
-37,Role-play customer scenarios and take self-quiz,Launch,2027-02-22,todo
-38,Start monthly sales log by category,Launch,2027-03-01,todo
+id,task,phase,goal,due,status
+16,Visit Handlooms and Textiles Director's office for society list,Research,Knowledge,2026-12-16,todo
+17,Visit Mangalagiri Apex Society and 2 weaver societies with question sheet,Research,Knowledge,2026-12-19,todo
+1,Decide budget range and funding source,Research,Budget,2026-12-20,todo
+2,Survey Mangalagiri handloom market and weavers,Research,Knowledge,2026-12-24,in progress
+18,Visit 3 more societies and log answers in weaver_interviews.csv,Research,Knowledge,2026-12-24,todo
+20,Handloom vs powerloom side-by-side practice and own photos,Research,Quality,2026-12-26,todo
+3,Visit 3-5 competing shops (Mangalagiri/Guntur/Vijayawada),Research,Competition,2026-12-27,todo
+22,Walk main road: shop rents and 5 competitor visits (competitors.csv),Research,Competition,2026-12-27,todo
+39,Benchmark online prices for the 8 quote products,Research,Competition,2026-12-29,todo
+4,Shortlist product mix (cotton sarees / dress material / men's wear / home linen),Research,Budget,2026-12-31,todo
+19,Collect quotes for 8 products from 5+ societies (quotes.csv),Research,Profit,2026-12-31,todo
+21,Visit a dyer and run bleed and rub tests on 5 sarees,Research,Quality,2027-01-02,todo
+41,Run shrinkage test on 3 cotton sarees (plan/quality-standards.md),Research,Quality,2027-01-02,todo
+5,Identify suppliers: weaver societies and APCO,Research,Profit,2027-01-03,todo
+40,Fill competitors.csv for 7 shops and rank their gaps,Research,Competition,2027-01-03,todo
+23,Meet a CA: business structure and GST decision,Plan,Setup,2027-01-05,todo
+24,Check AP Shop and Establishment fee and trade licence process,Plan,Setup,2027-01-08,todo
+25,Search trademark database for Apoorva Handlooms,Plan,Marketing,2027-01-08,todo
+6,Draft business plan and 12-month cash flow,Plan,Profit,2027-01-10,todo
+26,Handle Uppada/Dharmavaram/Venkatagiri samples at APCO or showroom,Research,Knowledge,2027-01-10,todo
+27,Finish price build-up for 20 products,Plan,Profit,2027-01-12,todo
+44,Replace pricing.csv placeholder costs with best quotes,Plan,Profit,2027-01-12,todo
+7,Finalize shop location and lease terms,Plan,Setup,2027-01-14,todo
+8,Brand name and logo (Apoorva Handlooms),Plan,Marketing,2027-01-14,todo
+47,Approve marketing calendar and launch budget split,Plan,Marketing,2027-01-15,todo
+28,Register Udyam and open current account,Execute,Setup,2027-01-17,todo
+29,"File trademark (classes 24, 25, 35)",Execute,Setup,2027-01-20,todo
+9,Register: Udyam / GST / Shop and Establishment,Execute,Setup,2027-01-24,todo
+30,Sign shop lease and get landlord NOC,Execute,Setup,2027-01-24,todo
+45,"Confirm monthly operating costs (rent, salaries) in operating_costs.csv",Plan,Profit,2027-01-24,todo
+48,Create Google Business Profile after lease,Execute,Marketing,2027-01-26,todo
+31,Apply Shop and Establishment and trade licence,Execute,Setup,2027-01-31,todo
+32,Check Handloom Mark requirements with Textiles Committee,Plan,Quality,2027-01-31,todo
+42,Agree defect grading and return terms with chosen suppliers,Plan,Quality,2027-01-31,todo
+46,"Fix pricing, discount and markdown policy",Plan,Profit,2027-01-31,todo
+49,Product photo shoot and weaver story cards,Execute,Marketing,2027-02-05,todo
+10,Interiors and fixtures,Execute,Setup,2027-02-07,todo
+33,Choose billing software and UPI/card setup,Execute,Setup,2027-02-07,todo
+34,Place first stock order (about 60% of plan),Execute,Budget,2027-02-10,todo
+11,Buy opening inventory,Execute,Budget,2027-02-14,todo
+12,Billing/POS setup and staff hiring,Execute,Setup,2027-02-14,todo
+43,Inspect first stock order and log it in quality_log.csv,Execute,Quality,2027-02-14,todo
+50,Finish flashcard deck and score 80%+,Plan,Knowledge,2027-02-15,todo
+35,Hire and train staff on care and authenticity talk,Execute,Knowledge,2027-02-17,todo
+36,Shop insurance and stock labelling,Execute,Setup,2027-02-20,todo
+13,Social media and WhatsApp catalog,Execute,Marketing,2027-02-21,todo
+37,Role-play customer scenarios and take self-quiz,Launch,Knowledge,2027-02-22,todo
+14,Soft launch,Launch,Marketing,2027-02-24,todo
+15,Grand launch,Launch,Marketing,2027-03-01,todo
+38,Start monthly sales log by category,Launch,Profit,2027-03-01,todo
