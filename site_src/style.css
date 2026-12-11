@@ -19,3 +19,5 @@ th, td { text-align:left; padding:6px 8px; border-bottom:1px solid var(--line); 
 th { font-size:12px; text-transform:uppercase; opacity:.7; }
 .done { opacity:.55; text-decoration:line-through; }
 canvas { max-height:300px; }
+nav.sub { padding-top:8px; }
+nav.sub button { font-size:13px; padding:4px 10px; }

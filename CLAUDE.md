@@ -15,7 +15,7 @@ Planning workspace for launching "Apoorva Handlooms", a medium-size handloom sho
 ## Architecture
 
 - `data/*.csv` is the source of truth for tasks, budget, suppliers, inventory plan and competitors. Edit the CSVs (not the site) to update the dashboard.
-- `research/*.md` and `plan/*.md` are findings and plans, rendered as tabs.
+- `research/*.md`, `plan/*.md` and `knowledge/*.md` (saree study notes) are rendered under the Research, Plan and Knowledge nav groups; the CSV files sit under Data.
 - `scripts/build_site.py` copies `site_src/` plus the above into `site/` and writes `manifest.json`; `site_src/app.js` builds a tab per manifest entry (Chart.js, PapaParse, marked from cdnjs, no bundler).
 - Dashboard logic expects `tasks.csv` columns `status` (`done` marks completion) and `budget.csv` columns `category`, `planned`, `actual`.
 - Decisions are logged as numbered files in `docs/decisions/`.
