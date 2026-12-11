@@ -10,8 +10,8 @@ Goal: know handloom well enough to buy, price, sell and teach it. Study notes li
 | Dyeing and finishing | tell dye types, test fastness, explain sizing | 09 | started |
 | Regional varieties | identify 10+ varieties and their GI status | 02 | started |
 | Authenticity | separate handloom, powerloom, printed, blended | 03 | started |
-| Quality control | grade pieces, spot defects, estimate shrinkage | gaps | not started |
-| Pricing | build a price from yarn to shelf | 10 | not started |
+| Quality control | grade pieces, spot defects, estimate shrinkage | 13 | started |
+| Pricing | build a price from yarn to shelf | 10 | started |
 | Selling | tell the story, handle objections, advise on care | 04, 12 | started |
 
 ## 12-week plan
@@ -20,7 +20,7 @@ Goal: know handloom well enough to buy, price, sell and teach it. Study notes li
 - **Weeks 5-6:** dyeing: visit a dyer; run bleed and rub tests on 5 sarees.
 - **Weeks 7-8:** varieties: handle Uppada, Dharmavaram, Venkatagiri and others at APCO or showrooms; build a swatch book.
 - **Weeks 9-10:** pricing: finish quotes and a full price build-up for 20 products.
-- **Weeks 11-12:** selling: role-play customer scenarios; take the full self-quiz.
+- **Weeks 11-12:** selling: role-play customer scenarios; take the full self-quiz and the Flashcards deck on the Knowledge tab (target 80%+ known).
 
 ## Resources to check (verify each exists and what it offers)
 - Handloom and Textiles Department, Mangalagiri (society lists, schemes)
