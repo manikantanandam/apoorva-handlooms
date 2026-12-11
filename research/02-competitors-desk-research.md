@@ -27,3 +27,11 @@
 - [Sai Durga Handlooms](https://www.sdhandlooms.in/)
 - [Lepakshi emporium](https://cultureandheritage.org/lepakshi-handicrafts-emporium-of-andhra-pradesh)
 - [Kankatala Vijayawada](https://kankatala.com/kankatala-vijayawada-store)
+
+## Google Maps sweep (2026-12-11)
+
+- 87 handloom and saree shops in Mangalagiri, taken from three Google Maps searches (handloom saree shop, saree shop, silk and cotton sarees). The third search found only 1 new shop, so coverage is close to complete.
+- Ranked in `data/competitors.csv` by a weighted score: (reviews x rating + 50 x 4.5) / (reviews + 50). Few-review shops can't top the list on a perfect 5.0.
+- Main clusters: Tenali Rd / Goli Vari St / Rajiv Centre, Bose Bomma Center / Main Bazaar, Bypass / NH 16 service road, Old Mangalagiri.
+- Real competition is about 15 shops with 100+ reviews. Many 5.0 shops have under 10 reviews.
+- Not covered: shops with no Google Maps listing, and Justdial-only listings.
