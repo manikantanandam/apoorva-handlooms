@@ -60,8 +60,16 @@ async function docView(path) {
   $("#view").innerHTML = `<div class="card">${marked.parse(md)}</div>`;
 }
 
+let groups = [];
+const docTitle = (d) => d.split("/").pop().replace(".md", "").replace(/^\d+-/, "").replace(/-/g, " ");
+
 function show(id) {
-  document.querySelectorAll("nav button").forEach((b) => b.classList.toggle("on", b.dataset.id === id));
+  const group = groups.find((g) => g.items.some(([i]) => i === id));
+  document.querySelectorAll("#tabs button").forEach((b) => b.classList.toggle("on", b.dataset.group === group.name));
+  $("#subtabs").innerHTML =
+    group.items.length > 1
+      ? group.items.map(([i, t]) => `<button data-id="${i}" class="${i === id ? "on" : ""}">${esc(t)}</button>`).join("")
+      : "";
   try { localStorage.setItem("tab", id); } catch {}
   if (id === "overview") return overview();
   if (id.endsWith(".csv")) return ($("#view").innerHTML = `<div class="card">${tableHtml(tables[id])}</div>`);
@@ -71,12 +79,23 @@ function show(id) {
 (async () => {
   manifest = await (await fetch("manifest.json")).json();
   for (const f of manifest.csv) tables[f] = await loadCsv(f);
-  const tabs = [["overview", "Overview"], ...manifest.csv.map((f) => [f, label(f)]), ...manifest.docs.map((d) => [d, d.split("/").pop().replace(".md", "")])];
-  $("#tabs").innerHTML = tabs.map(([id, t]) => `<button data-id="${id}">${esc(t)}</button>`).join("");
-  $("#tabs").onclick = (e) => e.target.dataset.id && show(e.target.dataset.id);
+  const docsIn = (folder) => manifest.docs.filter((d) => d.startsWith(folder + "/")).map((d) => [d, docTitle(d)]);
+  groups = [
+    { name: "Overview", items: [["overview", "Overview"]] },
+    { name: "Data", items: manifest.csv.map((f) => [f, label(f)]) },
+    { name: "Plan", items: docsIn("plan") },
+    { name: "Research", items: docsIn("research") },
+    { name: "Knowledge", items: docsIn("knowledge") },
+  ].filter((g) => g.items.length);
+  $("#tabs").innerHTML = groups.map((g) => `<button data-group="${g.name}">${esc(g.name)}</button>`).join("");
+  $("#tabs").onclick = (e) => {
+    const g = groups.find((x) => x.name === e.target.dataset.group);
+    if (g) show(g.items[0][0]);
+  };
+  $("#subtabs").onclick = (e) => e.target.dataset.id && show(e.target.dataset.id);
   const days = Math.ceil((LAUNCH - new Date()) / 864e5);
   $("#countdown").textContent = `Launch 1 Mar 2027 · ${days} days`;
   let start = "overview";
   try { start = localStorage.getItem("tab") || start; } catch {}
-  show(tabs.some(([id]) => id === start) ? start : "overview");
+  show(groups.some((g) => g.items.some(([i]) => i === start)) ? start : "overview");
 })();
