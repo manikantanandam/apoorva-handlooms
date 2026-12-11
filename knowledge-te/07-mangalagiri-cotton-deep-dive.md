@@ -3,6 +3,10 @@
 మూలాలు మిశ్రమం (ప్రభుత్వ పేజీలు, వికీపీడియా, ప్రయాణ, రిటైల్ పేజీలు). ప్రతి వివరాన్నీ నేతగాళ్ల దగ్గర నిర్ధారించుకోండి.
 
 ## దీన్ని ప్రత్యేకం చేసేవి
+
+![Mangalagiri sarees](https://commons.wikimedia.org/wiki/Special:FilePath/Mangalagiri_Sarees.jpg?width=700)
+*మంగళగిరి చీరలు (2014). ఫోటో: Durgarao Vuddanti. లైసెన్స్: CC BY 2.0. [మూలం](https://commons.wikimedia.org/wiki/File:Mangalagiri_Sarees.jpg)*
+
 - సన్నని కౌంట్ కాటన్; పడుగు, పేక రెండింటిలో 80s కంబ్డ్ కాటన్ దారం వాడతారని చెబుతారు.
 - చీర ఒడలు సాదాగా ఉంటుంది: ఒడలులో అదనపు పేక డిజైన్లు ఉండవు. డిజైన్ అంతా అంచులో, అదనపు పడుగుతో నేస్తారు.
 - **నిజాం అంచు:** గ్రాఫ్ పేపర్‌పై చుక్కలు గుర్తించి డిజైన్ ప్లాన్ చేస్తారు; డాబీతో నేస్తారు (8 లేదా 12 లివర్ బ్యారెల్ డాబీ ప్రస్తావన ఉంది).
@@ -23,3 +27,13 @@
 - ఏ రంగులు వాడతారు, ఏ రంగులకు ఏవి
 - ఒక చీరకు ఎన్ని రోజులు, ఒక చీరకు కూలీ ఎంత
 - ఏ డిజైన్లు, చారలు సంప్రదాయమైనవి, ఏవి కొత్తవి
+
+## చిత్రాలు
+
+![Mature cotton boll](https://commons.wikimedia.org/wiki/Special:FilePath/Mature_cotton_boll_in_Raichur,_Karnataka.jpg?width=700)
+*కోతకు సిద్ధమైన పత్తి కాయలు (రాయచూరు, కర్ణాటక). ఫోటో: Nanditha Gogate, WELL Labs. లైసెన్స్: CC BY-SA 4.0. [మూలం](https://commons.wikimedia.org/wiki/File:Mature_cotton_boll_in_Raichur,_Karnataka.jpg)*
+
+
+![Charkha](https://commons.wikimedia.org/wiki/Special:FilePath/Charkha_spinning.jpg?width=700)
+*చరఖా: పత్తిని దారంగా మార్చే సంప్రదాయ రాట్నం. ఫోటో: Bhoomi lakher. లైసెన్స్: CC BY-SA 4.0. [మూలం](https://commons.wikimedia.org/wiki/File:Charkha_spinning.jpg)*
+

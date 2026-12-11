@@ -11,3 +11,13 @@
 - Soak a small sample in lukewarm water and check for bleeding.
 - Tell buyers to wash dark colours separately for the first few washes.
 - Ask the society which dye type was used and record it in `data/quotes.csv` notes.
+
+## Pictures
+
+![Dyed yarn hanks](https://commons.wikimedia.org/wiki/Special:FilePath/Space_dyeing.jpg?width=700)
+*Dyed yarn hanks (Ludhiana, Punjab; shows the hank form used in dyeing). Photo: Rajivvasudev. Licence: CC BY-SA 4.0. [Source](https://commons.wikimedia.org/wiki/File:Space_dyeing.jpg)*
+
+
+![Yarn hanks drying](https://commons.wikimedia.org/wiki/Special:FilePath/Air_drying.jpg?width=700)
+*Open-air drying of yarn hanks after dyeing (Ludhiana, Punjab). Photo: Rajivvasudev. Licence: CC BY-SA 4.0. [Source](https://commons.wikimedia.org/wiki/File:Air_drying.jpg)*
+

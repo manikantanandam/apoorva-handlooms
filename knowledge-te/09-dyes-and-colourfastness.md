@@ -11,3 +11,13 @@
 - చిన్న ముక్కను గోరువెచ్చని నీటిలో నానబెట్టి రంగు కారుతుందేమో చూడండి.
 - ముదురు రంగులను మొదటి కొన్ని ఉతుకులు వేరుగా ఉతకమని కొనుగోలుదారులకు చెప్పండి.
 - ఏ రకం రంగు వాడారో సొసైటీని అడిగి `data/quotes.csv` నోట్స్‌లో రాయండి.
+
+## చిత్రాలు
+
+![Dyed yarn hanks](https://commons.wikimedia.org/wiki/Special:FilePath/Space_dyeing.jpg?width=700)
+*రంగు వేసిన దారపు హ్యాంక్‌లు (లుధియానా, పంజాబ్; రంగులు వేసే హ్యాంక్ రూపాన్ని చూపుతుంది). ఫోటో: Rajivvasudev. లైసెన్స్: CC BY-SA 4.0. [మూలం](https://commons.wikimedia.org/wiki/File:Space_dyeing.jpg)*
+
+
+![Yarn hanks drying](https://commons.wikimedia.org/wiki/Special:FilePath/Air_drying.jpg?width=700)
+*రంగు వేశాక దారపు హ్యాంక్‌లను బయట ఆరబెట్టడం (లుధియానా, పంజాబ్). ఫోటో: Rajivvasudev. లైసెన్స్: CC BY-SA 4.0. [మూలం](https://commons.wikimedia.org/wiki/File:Air_drying.jpg)*
+

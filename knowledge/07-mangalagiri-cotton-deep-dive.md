@@ -3,6 +3,10 @@
 Sources are mixed (state pages, Wikipedia, travel and retail pages). Confirm every detail with weavers.
 
 ## What defines it
+
+![Mangalagiri sarees](https://commons.wikimedia.org/wiki/Special:FilePath/Mangalagiri_Sarees.jpg?width=700)
+*Mangalagiri sarees (2014). Photo: Durgarao Vuddanti. Licence: CC BY 2.0. [Source](https://commons.wikimedia.org/wiki/File:Mangalagiri_Sarees.jpg)*
+
 - Fine-count cotton, usually described as 80s combed cotton yarn in both warp and weft.
 - Plain body: no extra-weft designs on the body. The design is in the border, made with extra warp.
 - **Nizam border:** planned by plotting dots on graph paper, woven with a dobby (8 or 12 lever barrel dobby mentioned).
@@ -23,3 +27,13 @@ Sources are mixed (state pages, Wikipedia, travel and retail pages). Confirm eve
 - Which dyes they use, and for which colours
 - Days per saree and wage per saree
 - Which designs and stripes are traditional vs new
+
+## Pictures
+
+![Mature cotton boll](https://commons.wikimedia.org/wiki/Special:FilePath/Mature_cotton_boll_in_Raichur,_Karnataka.jpg?width=700)
+*Mature cotton bolls ready for picking (Raichur, Karnataka). Photo: Nanditha Gogate, WELL Labs. Licence: CC BY-SA 4.0. [Source](https://commons.wikimedia.org/wiki/File:Mature_cotton_boll_in_Raichur,_Karnataka.jpg)*
+
+
+![Charkha](https://commons.wikimedia.org/wiki/Special:FilePath/Charkha_spinning.jpg?width=700)
+*A charkha, the traditional spinning wheel that turns cotton into yarn. Photo: Bhoomi lakher. Licence: CC BY-SA 4.0. [Source](https://commons.wikimedia.org/wiki/File:Charkha_spinning.jpg)*
+
